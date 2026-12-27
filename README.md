@@ -21,11 +21,11 @@ Jadikan video referensi sebagai acuan gaya dan konsep editing, bukan sebagai acu
 Terapkan struktur editannya seperti ini:
 - hook (narasi hook) contoh narasi: Orang ini melukis sambil maen musik, gokil. 
 
-- video kocak di masukin ketika pembacaan narasi: "jadi cuy ceritanya ..." masukin video di folder video kocak pilih salah satu, durasi menyesuaikan video kocak bukan menyesuaikan narasi jadi narasi VO tetep lanjut tanpa jeda pelengkap ini hanya untuk di pembacaan narasi awal kenalan. selanjutnya edit sesuai narasi kenalan
+- video kocak di masukin ketika pembacaan narasi: "jadi cuy ceritanya ..." masukin video di folder video kocak pilih salah satu, durasi menyesuaikan video kocak bukan menyesuaikan narasi jadi narasi VO tetep lanjut tanpa jeda pelengkap ini hanya untuk di pembacaan narasi awal kenalan. wajib memberikan pilihan dulu sebelum ngedit mau pake video kocak atau video meme yang mana untuk bagian ini kasih gambar Sheet semua videonya. biar bisa memilih dulu. selanjutnya edit sesuai narasi kenalan dan lanjit setelah setuju.
 
 - kenalan (narasi kenalan) contoh narasi: Jadi cuy ceritanya, ada abang rambut perak yang nggak bisa milih. Mau jadi pelukis apa pemain perkusi. Akhirnya dua duanya diembat.
 
-- video meme (pelengkap 1-2 detik) 
+- video meme (pelengkap 1-2 detik) sesuai narasi jika ada kata kocak maka pakai meme ketawa jika garing meme yang cocok untuk narasi garing intinya sesuaikan sama narasi kenalan.
 
 - pancingan (narasi pancingan) contoh narasi : Tapi bukan cuma itu. Coba lu perhatiin tangannya. Kanan megang alat gambar sekalian pemukul, kiri megang stik.
 
