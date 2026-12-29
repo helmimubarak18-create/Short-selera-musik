@@ -56,11 +56,12 @@ Jangan hanya menampilkan footage utama secara terus-menerus. Variasikan dengan:
 - Video meme singkat.
 - Gambar objek pendukung.
 - Cutout karakter.
-- Panah merah.
+- Panah merah wajib menggunakan yang seeprti coretan spidom untuk panahnya.
 - Tulisan penekanan.
 - Screenshot.
 - Zoom dan efek visual.
 - Sound effect.
+- untuk lingkaran penanda wajib memakai yang seperti coretan spidol jangan bawaan claude jika gambar png kurang halus ada putih putihnya dikit hapus aja sehingga terlihat sempurna.
 
 Masukkan elemen tersebut tepat ketika narasi membutuhkannya.
 
