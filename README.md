@@ -29,15 +29,13 @@ Terapkan struktur editannya seperti ini:
 
 - pancingan (narasi pancingan) contoh narasi : Tapi bukan cuma itu. Coba lu perhatiin tangannya. Kanan megang alat gambar sekalian pemukul, kiri megang stik.
 
-- memperlihatkan bagian terbaik video asli durasi 3 detikan (untuk mempertahankan audiens)
-
-- video bagian cerita kocak masukan ketika pembacaan narasi sesuai konteks narasi misal ketika membacakan cerita dikejar polisi maka cari video bagian cerita kocak yang sedang dikejar polisi di folder video bagian cerita sesuai narasi. seperti footage jadi VO tetap lanjut cuman adegannya memakai video di folder video bagian cerita kocak
+- video bagian cerita kocak masukan ketika pembacaan narasi sesuai konteks narasi misal ketika membacakan cerita dikejar polisi maka cari video bagian cerita kocak yang sedang dikejar polisi di folder video bagian cerita sesuai narasi. seperti footage jadi VO tetap lanjut cuman adegannya memakai video di folder video bagian cerita kocak, video meme atau video kocak, dipilih sesuai kebutuhan konten
 
 - cerita (narasi cerita) contoh narasi: Ternyata ini konsepnya Ilustrasonico, dari Argentina. Sejak sekitar dua ribu lima, mereka gambar sambil ngeband. Coretannya ikut jadi irama. Yang digambar kali ini Charly Garcia, musisi legendaris Argentina.
 
 - memperlihatkan keseluruhan video utama.
 
-- pembacaan komen netizen
+- pembacaan komen netizen background video asli atau video utama dengan konsep visaul komentar netizen seperti biasa.
 
 - Punchline masuk video meme sesuai konteks video utama 2-4 detikan sambil baca narasi penutup
 
@@ -65,9 +63,9 @@ Jangan hanya menampilkan footage utama secara terus-menerus. Variasikan dengan:
 
 Masukkan elemen tersebut tepat ketika narasi membutuhkannya.
 
-Contoh: ketika narator berkata "Jadi cuy ceritanya", kamu boleh memasukkan video meme lucu selama beberapa detik, kemudian kembali ke footage utama.
+Contoh: ketika narator berkata "Jadi cuy ceritanya", kamu boleh memasukkan video meme lucu, video kocak, video verita kocak pilih dari sumber video yang ada selama beberapa detik, kemudian kembali ke footage utama.
 
-Ketika narator menyebut objek, tampilkan objeknya. Ketika narator menjelaskan detail objek, tampilkan close-up. Ketika narator menyampaikan lelucon, masukkan meme atau cutout reaksi yang cocok.
+Ketika narator menyebut objek, tampilkan objeknya. Ketika narator menjelaskan detail objek, tampilkan close-up. Ketika narator menyampaikan lelucon, masukkan meme atau cutout reaksi yang cocok. atau sound efek sesuai kebutuhan narasi.
 
 Jangan memasukkan meme secara acak. Jangan menggunakan satu visual hanya karena masih berhubungan secara umum dengan topik. Visual harus mendukung makna kalimat yang sedang dibacakan.
 
@@ -76,7 +74,7 @@ PRIORITAS EDITING
 1. Footage utama harus menjadi tulang punggung cerita.
 2. Visual pendukung harus mengikuti narasi.
 3. video Meme digunakan untuk humor dan variasi. (pilih di folder video meme jangan memakai yang udah di pake video refrensi)
-4. video kocak (pakai di folder video kocak cari dan pilih yang lain jangan memakai seperti yang di pakai refresni)
+4. video kocak (pakai di folder video kocak atau folder semua video yang terseedia cari dan pilih yang lain jangan memakai seperti yang di pakai refresni)
 5. video bagian cerita kocak wajib ada dan wajib memakai sound efek sesuai video, misal kalau terjatuh berarti pake sound efek yang cocok ketika jatuh bisa boom, fart, atau sejenisnya.(pilih di folder video cerita kocak jangan memakai seperti refrensi)
 6. Cutout dan panah digunakan untuk mengarahkan perhatian.
 7. Tulisan hanya subtitle dan tulisan yang memperjelas atau memperkuat inti narasi. jangan terlalu rame dengan tulisan.
@@ -91,6 +89,7 @@ PRIORITAS EDITING
 16. setiap narasi membacakan komentar netizen editan untuk screenshot komenan yang saya kirim wajib di crop hanya komenan dari netizen yang di bacakan dan di tampilkan di tengah layar gak terlalu kecil dan gak terlalu besar dengan efek pop saat vo/narator membacakannya, setelah membaca komenan pertama dan lanjut membaca komenan kedua screenshot yang udah di crop dan dibacakan oleh narator yang pertama itu di geser sedikit ke atas dengan efek geser halus dan efek blur seperti antrian gitu sampai pembacaan komenan selesai animasinya kurang lebih seperti itu. pembacaan komen netizen di bacakan setelah video full baru lanjut ke narasi pembacaan komen netizen.
 17. jika membutuhkan equalizer dan icon musik untuk animasi motion graphics pakai aset gambar equalizer di folder icon penanda dan jadikan animasi motion graphics,jangan memakai bawaan claude.
 18. setiap pembacaan komen netizen sambil narator menanggapi selalu pakai video meme sesuai narasi 1-2 detik aja sesuai tanggapan komenan yang di bacakan misal ada komen dari akun xxx : "kenapa konten gini susah viral?" narator menanggapi: "iya ya padahal bagus" nah pas sedang menanggapinya itu klipnya pake meme sesuai narasi tanggapan.
+19. sound efek atau sound video meme dan video pendukung wajib memakai fade in dan fade out biar hasilnya tidak patah
 
 EKSEKUSI
 
