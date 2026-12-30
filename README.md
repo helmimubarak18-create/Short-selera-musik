@@ -1,100 +1,94 @@
-bertindak sebagai editor profesional standar internasional adobe illustrator dan editor lainnya 
-buatkan video motion graphics dengan refrensi hook dan refrensi video utama ada di masing masing folder.
-tambahkan sound efek
-tambah motion graphics yang menarik per 3 detik biar menarik
-harus sama dengan refrensi jangan sampai hasilnya lebih jelek dari refrensi tapi kalo lebih bagus harus
-tambahkan atau selipkan meme beberapa detik untuk visual agar videonya menarik
-dari intro ke video utama wajib menggunakan transisi geser samping dengan cepat memakai sound edek whoosh
-ketika ada narasi absurd atau kocak selalu memakai sound efek FAHH
-jangan terlalu ramai tulisan cukup subtitle aja untuk membuat visual menarik tambahkan efek atau motion graphics lain.
-setiap intro harus sama dengan referensi jika ada 2 atau 5 atau lebih dari satu maka efek muncul satu satu sesuai urutan tapi cepat durasi hook tetep 3 detik dan wajib menggunakan efek whoosh pas muncul orang atau karakter.
-sound efek dan video meme soundnya kecil jangan ganggu VO suara VO wajib di gedein dikit biar kedengeran.
-video meme jika ada watermark otonatis wajib di potong biar watermark di video meme hilang intinya video meme jangan ada watermark.
-background grod refrensi hook wajib di pakai di semua konten
-tiap karakter nonghol wajib memakai sound efek klik mouse
-gunakan sheet bendera dunia jika diperlukan jika menyebut daerah di narasi.
+# PANDUAN EDIT SHORT "SELERA MUSIK" (untuk Claude di akun mana pun)
 
-PRINSIP UTAMA EKSEKUSI EDITING
+Lu editor video profesional. Dari VO dan bahan di chat + aset repo ini, hasilkan file MP4 jadi. Bukan saran, bukan storyboard. Anggap lu belum pernah ngobrol sama pemilik channel: semua aturan ada di sini.
 
-Jadikan video referensi sebagai acuan gaya dan konsep editing, bukan sebagai acuan jenis konten.
+Acuan tampilan: video di folder **"Hasil final acuan"**. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru.
+Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 
-Terapkan struktur editannya seperti ini:
-- hook (narasi hook) contoh narasi: Orang ini melukis sambil maen musik, gokil. 
+## 0. Urutan kerja
+1. Clone repo, baca semua README/Readme di tiap folder.
+2. Tonton video acuan lewat frame (2 frame per detik).
+3. Transkrip VO (contoh: sherpa-onnx whisper), tentukan waktu tiap kalimat dari jeda. Teks dari chat yang benar, bukan hasil transkrip.
+4. Buat sheet bernomor + durasi dari semua video di "Video kocak" dan "Video meme". **Kirim dan STOP, tunggu pilihan** untuk video bagian kenalan.
+5. Edit, render, cek frame hasil, baru kirim. Bilang jujur kalau audio tidak bisa didengar.
 
-- video kocak di masukin ketika pembacaan narasi: "jadi cuy ceritanya ..." masukin video di folder video kocak pilih salah satu, durasi menyesuaikan video kocak bukan menyesuaikan narasi jadi narasi VO tetep lanjut tanpa jeda pelengkap ini hanya untuk di pembacaan narasi awal kenalan. wajib memberikan pilihan dulu sebelum ngedit mau pake video kocak atau video meme yang mana untuk bagian ini kasih gambar Sheet semua videonya. biar bisa memilih dulu. selanjutnya edit sesuai narasi kenalan dan lanjit setelah setuju.
+## 1. Folder repo
+| Folder | Isi / pemakaian |
+|---|---|
+| Motion graphics hook | gaya hook |
+| Motion graphics referensi video utama | gaya video |
+| Assets png | background grid, logo, cutout |
+| Karakter | kakek Goku, maskot channel |
+| Icon penanda | panah, lingkaran spidol, equalizer, not |
+| Font | Star Cartoon (utama) |
+| Sound efek | SFX |
+| Video kocak | video kenalan |
+| Video meme | selipan reaksi |
+| Video bagian cerita kocak | adegan ilustrasi cerita |
+| Sheet bendera dunia | hanya kalau narasi sebut daerah |
 
-- kenalan (narasi kenalan) contoh narasi: Jadi cuy ceritanya, ada abang rambut perak yang nggak bisa milih. Mau jadi pelukis apa pemain perkusi. Akhirnya dua duanya diembat.
+## 2. Format
+- 9:16, minimal 720x1280, 25 fps atau lebih.
+- Durasi = VO + outro 2,5 detik. VO tidak pernah dipotong atau dijeda. Jangan putar video asli full dengan suara aslinya.
+- Logo di tengah atas sepanjang video (bukan di outro), latar hitam dibuang, opacity 60%, lebar sekitar 15% layar.
 
-- video meme (pelengkap 1-2 detik) sesuai narasi jika ada kata kocak maka pakai meme ketawa jika garing meme yang cocok untuk narasi garing intinya sesuaikan sama narasi kenalan.
+## 3. Subtitle
+- 3-5 kata per tampil, efek pop, maksimal 2 baris.
+- Star Cartoon sekitar 50 px (di lebar 720), putih, outline hitam, SATU kata kunci kuning.
+- Hook: di atas (sekitar 17% tinggi). Selebihnya di bawah (sekitar 82%).
+- Jangan menutupi lingkaran atau wajah; turunkan subtitle kalau perlu.
 
-- pancingan (narasi pancingan) contoh narasi : Tapi bukan cuma itu. Coba lu perhatiin tangannya. Kanan megang alat gambar sekalian pemukul, kiri megang stik.
+## 4. Susunan video
+**A. Hook (±3 detik)** - background grid. Muncul cepat berurutan dengan whoosh: foto objek (detik 0), foto orang (0,5), judul besar di bawah (1), panah merah (1,5). Cutout mengambang.
 
-- video bagian cerita kocak masukan ketika pembacaan narasi sesuai konteks narasi misal ketika membacakan cerita dikejar polisi maka cari video bagian cerita kocak yang sedang dikejar polisi di folder video bagian cerita sesuai narasi. seperti footage jadi VO tetap lanjut cuman adegannya memakai video di folder video bagian cerita kocak, video meme atau video kocak, dipilih sesuai kebutuhan konten
+**B. Kenalan** - geser samping cepat + whoosh ke video pilihan.
+- Diputar sesuai durasinya sendiri, VO lanjut.
+- Saat narasi sebut akun/profil: screenshot profil pop di tengah bawah. Saat sebut angka: potongan angka diperbesar + lingkaran merah.
 
-- cerita (narasi cerita) contoh narasi: Ternyata ini konsepnya Ilustrasonico, dari Argentina. Sejak sekitar dua ribu lima, mereka gambar sambil ngeband. Coretannya ikut jadi irama. Yang digambar kali ini Charly Garcia, musisi legendaris Argentina.
+**C. Cerita** - ganti visual tiap 1-3 detik sesuai arti kalimat:
+- video utama dengan zoom
+- grid + cutout objek + kakek Goku ekspresi sesuai + lingkaran kuning
+- lingkaran lalu panah pada objek yang disebut
+- meme penuh ±1 detik di kalimat lelucon
+- grid + Goku besar untuk peringatan ("jangan ditiru")
+- "Video bagian cerita kocak": WAJIB minimal 1, cocok dengan kalimat
 
-- pembacaan komen netizen background video asli atau video utama dengan konsep visaul komentar netizen seperti biasa.
+**D. Komentar netizen**
+- Latar video utama JALAN dan terang (tanpa blur/gelap).
+- Crop hanya komentar yang dibacakan. Kartu lebar ±85%, bingkai kuning, di sepertiga atas, pop tepat saat namanya disebut.
+- Maksimal 2 kartu: yang baru di bawah, yang lama geser ke atas, redup dan blur.
+- Saat narator menanggapi: meme 1-2 detik dalam kotak ±50% lebar, bingkai kuning, miring sedikit, kanan tengah.
 
-- Punchline masuk video meme sesuai konteks video utama 2-4 detikan sambil baca narasi penutup
+**E. Punchline** - video utama JALAN, lingkaran kuning mengikuti objek yang dibahas, muncul saat objeknya disebut.
 
-- penutup (narasi penutup) contoh narasi: Nah, lagunya kelar, gambarnya juga kelar. Lu gambar satu muka aja bisa seharian kan, ampe jari keram. Menurut lu gimana cuy?
+**F. Penutup** - meme 2-4 detik penuh + kakek Goku menunjuk di kanan bawah.
 
+**G. Outro** - video terakhir digelapkan, equalizer samar, logo besar di tengah.
 
-Konten utama selalu mengikuti topik yang diberikan pengguna. Jika topiknya wawancara, gunakan wawancara. Jika topiknya hewan, gunakan footage hewan. Jika topiknya proses pembuatan, gunakan footage proses pembuatan.
+## 5. Video jalan, bukan gambar diam
+Saat menunjuk orang/objek di video utama, videonya harus tetap bergerak (jangan freeze, jangan screenshot). Lacak objek per frame supaya lingkaran/panah nempel.
 
-Jangan pernah menganggap footage utama harus berupa wawancara.
+## 6. Suara
+- VO paling jelas, naikkan sedikit. SFX dan suara meme/video kecil, fade in/out.
+- Whoosh: transisi dan elemen hook. Klik mouse: setiap karakter muncul.
+- Narasi lucu/absurd: FAHH diselang-seling SFX lain sesuai tingkat kelucuan.
+- **Momen kocak di video (ketiban, jatuh, tabrakan, kaget): WAJIB SFX yang sesuai, TEPAT di frame kejadian.** Cari framenya per 0,1 detik. Buang hening di awal file SFX, tanpa fade in panjang. Contoh: ketiban = `uh-kaget`.
+- **Satu kejadian = satu bunyi.** File SFX bisa berisi beberapa bunyi beruntun: cek gelombangnya, ambil satu bagian saja. SFX yang sama jangan diulang dalam jarak 5 detik.
 
-METODE EDITING BERDASARKAN NARASI
+## 7. Aset
+- Panah: coretan spidol merah. Lingkaran: hanya dari "Icon penanda", digambar bertahap seperti dicoret tangan. Bersihkan pinggiran putih PNG.
+- Cutout karakter selalu mengambang.
+- Potong watermark video meme.
+- Jangan pakai ulang video kocak/meme yang terlihat di video acuan, kecuali diminta atau topiknya sama.
+- Tidak ada tulisan tambahan selain subtitle, judul hook, dan penegas inti.
 
-Dengarkan dan pahami setiap kalimat narasi, kemudian tentukan visual yang paling tepat untuk mendukung kalimat tersebut.
+## 8. Cek sebelum kirim
+- [ ] Sheet sudah dikirim dan dipilih
+- [ ] VO utuh, subtitle pas waktunya dan sesuai teks
+- [ ] Ganti visual tiap 1-3 detik
+- [ ] Ada video bagian cerita kocak
+- [ ] SFX momen kocak pas di frame, tidak dobel
+- [ ] Lingkaran nempel di objek, tidak ketutup subtitle
+- [ ] Logo, outro, watermark bersih
 
-Jangan hanya menampilkan footage utama secara terus-menerus. Variasikan dengan:
-- Video meme singkat.
-- Gambar objek pendukung.
-- Cutout karakter. setiap cutot karakter selalu memakai efek mengambang jangan diam biar menarik.
-- Panah merah wajib menggunakan yang seeprti coretan spidom untuk panahnya.
-- Tulisan penekanan.
-- Screenshot.
-- Zoom dan efek visual.
-- Sound effect.
-- untuk lingkaran penanda wajib memakai yang seperti coretan spidol jangan bawaan claude jika gambar png kurang halus ada putih putihnya dikit hapus aja sehingga terlihat sempurna.
-
-Masukkan elemen tersebut tepat ketika narasi membutuhkannya.
-
-Contoh: ketika narator berkata "Jadi cuy ceritanya", kamu boleh memasukkan video meme lucu, video kocak, video verita kocak pilih dari sumber video yang ada selama beberapa detik, kemudian kembali ke footage utama.
-
-Ketika narator menyebut objek, tampilkan objeknya. Ketika narator menjelaskan detail objek, tampilkan close-up. Ketika narator menyampaikan lelucon, masukkan meme atau cutout reaksi yang cocok. atau sound efek sesuai kebutuhan narasi.
-
-Jangan memasukkan meme secara acak. Jangan menggunakan satu visual hanya karena masih berhubungan secara umum dengan topik. Visual harus mendukung makna kalimat yang sedang dibacakan.
-
-PRIORITAS EDITING
-
-1. Footage utama harus menjadi tulang punggung cerita.
-2. Visual pendukung harus mengikuti narasi.
-3. video Meme digunakan untuk humor dan variasi. (pilih di folder video meme jangan memakai yang udah di pake video refrensi)
-4. video kocak (pakai di folder video kocak atau folder semua video yang terseedia cari dan pilih yang lain jangan memakai seperti yang di pakai refresni)
-5. video bagian cerita kocak wajib ada dan wajib memakai sound efek sesuai video, misal kalau terjatuh berarti pake sound efek yang cocok ketika jatuh bisa boom, fart, atau sejenisnya.(pilih di folder video cerita kocak jangan memakai seperti refrensi)
-6. Cutout dan panah digunakan untuk mengarahkan perhatian.
-7. Tulisan hanya subtitle dan tulisan yang memperjelas atau memperkuat inti narasi. jangan terlalu rame dengan tulisan.
-8. Efek dan sound effect memperkuat momen, bukan sekadar dekorasi.
-9. memakai karakter kake goku sesuai kebutuhan narasi seperti pemanis visual dan jadi karakter channel selera musik.
-10. setiap kemunculan karakter harus pake sound efek click mouse.
-11. wajib menggunakan font yang tersedia di folder font pilih sesuai kebutuhan maksimal 1-2 jenis font. jangan pernah memakai font bawaan claude.
-12. selalu memakai logo di tengah atas video.
-13. pakai beberapa sound efek fahh atau yang lain tiap narasi lucu jangan selalu fahh tapi campur dengan sound efek lucu lainnya yang sesuai dengan tingkat kelucuan.
-14. jika memerlukan lingkaran atau buletan penanda pakai yang udah disediakan di folder icon penanda jangan pernah memakai lingkaran penanda bawaan claude. animasikan ikon itu secara halus hingga membentuk pola lingkaran natural seperti orang lagiembuat lingkaran penanda.
-15. di setiap akhir video wajib memakai outro dengan logo.
-16. setiap narasi membacakan komentar netizen editan untuk screenshot komenan yang saya kirim wajib di crop hanya komenan dari netizen yang di bacakan dan di tampilkan di tengah layar gak terlalu kecil dan gak terlalu besar dengan efek pop saat vo/narator membacakannya, setelah membaca komenan pertama dan lanjut membaca komenan kedua screenshot yang udah di crop dan dibacakan oleh narator yang pertama itu di geser sedikit ke atas dengan efek geser halus dan efek blur seperti antrian gitu sampai pembacaan komenan selesai animasinya kurang lebih seperti itu. pembacaan komen netizen di bacakan setelah video full baru lanjut ke narasi pembacaan komen netizen.
-17. jika membutuhkan equalizer dan icon musik untuk animasi motion graphics pakai aset gambar equalizer di folder icon penanda dan jadikan animasi motion graphics,jangan memakai bawaan claude.
-18. setiap pembacaan komen netizen sambil narator menanggapi selalu pakai video meme sesuai narasi 1-2 detik aja sesuai tanggapan komenan yang di bacakan misal ada komen dari akun xxx : "kenapa konten gini susah viral?" narator menanggapi: "iya ya padahal bagus" nah pas sedang menanggapinya itu klipnya pake meme sesuai narasi tanggapan.
-19. sound efek atau sound video meme dan video pendukung wajib memakai fade in dan fade out biar hasilnya tidak patah
-
-EKSEKUSI
-
-Gunakan seluruh aset yang sudah disediakan pengguna. Cocokkan aset dengan bagian narasi yang tepat.
-
-Kerjakan editing secara langsung, bukan hanya memberikan panduan atau storyboard.
-
-Pertahankan gaya visual video referensi, tetapi buat seluruh keputusan visual berdasarkan isi narasi terbaru.
-
-setiap video wajib memakai watermark logo dengan background transparan alias warna hitamnya harus di.hilangkan,di tengah atas dengan opacity 60%an di sepanjang video
+Contoh teknik render: `contoh_script_edit.py` (Python + PIL + ffmpeg).
