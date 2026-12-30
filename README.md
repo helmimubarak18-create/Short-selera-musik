@@ -2,20 +2,20 @@
 
 Lu editor video profesional. Dari VO dan bahan di chat + aset repo ini, hasilkan file MP4 jadi. Bukan saran, bukan storyboard. Anggap lu belum pernah ngobrol sama pemilik channel: semua aturan ada di sini.
 
-Acuan tampilan: file **`short_sound_horeg_v5.mp4`** di halaman utama repo. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru.
+Acuan tampilan: file **`short_sound_horeg_v5.mp4`** di halaman utama repo. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru. **Khusus hook, acuannya folder "Motion graphics hook" (lihat 4A).**
 Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 
 ## 0. Urutan kerja
 1. Clone repo, baca semua README/Readme di tiap folder.
-2. Tonton video acuan lewat frame (2 frame per detik).
+2. Tonton video acuan **dan semua referensi di "Motion graphics hook"** lewat frame (minimal 2 frame per detik; untuk hook per 0,1 detik).
 3. Transkrip VO (contoh: sherpa-onnx whisper), tentukan waktu tiap kalimat dari jeda. Teks dari chat yang benar, bukan hasil transkrip.
-4. Buat sheet bernomor + durasi dari semua video di "Video kocak" dan "Video meme". **Kirim dan STOP, tunggu pilihan** untuk video bagian kenalan.
+4. Buat sheet bernomor + durasi dari semua video di "Video kocak" dan "Video meme". **Kirim dan STOP, tunggu pilihan** untuk video bagian kenalan. Kalau gambar cutout orang untuk hook belum dikirim, minta sekalian di sini.
 5. Edit, render, cek frame hasil, baru kirim. Bilang jujur kalau audio tidak bisa didengar.
 
 ## 1. Folder repo
 | Folder | Isi / pemakaian |
 |---|---|
-| Motion graphics hook | gaya hook |
+| Motion graphics hook | **referensi WAJIB gaya hook** |
 | Motion graphics referensi video utama | gaya video |
 | Assets png | background grid, logo, cutout |
 | Karakter | kakek Goku, maskot channel |
@@ -39,7 +39,10 @@ Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 - Jangan menutupi lingkaran atau wajah; turunkan subtitle kalau perlu.
 
 ## 4. Susunan video
-**A. Hook (±3 detik)** - background grid. Muncul cepat berurutan dengan whoosh: foto objek (detik 0), foto orang (0,5), judul besar di bawah (1), panah merah (1,5). Cutout mengambang.
+**A. Hook (±3 detik)** - WAJIB, berlaku untuk SEMUA jenis konten (kocak, sedih, galau, dll).
+- Gaya HARUS SAMA dengan referensi di folder "Motion graphics hook": susunan layar, posisi, gerakan, urutan muncul, dan timing. Tidak boleh dibuat versi lain. Jenis konten hanya mengubah isi (video, orang, teks), bukan gayanya.
+- Latar: video yang berjalan, diambil dari **momen terbaik** isi video konten tersebut (bukan grid, bukan gambar diam).
+- Orang: pakai **gambar cutout yang dikirim pemilik channel di chat**. Jangan diganti, digambar ulang, atau diambil dari sumber lain. Kalau belum ada, minta dulu.
 
 **B. Kenalan** - geser samping cepat + whoosh ke video pilihan.
 - Diputar sesuai durasinya sendiri, VO lanjut.
@@ -84,6 +87,8 @@ Saat menunjuk orang/objek di video utama, videonya harus tetap bergerak (jangan 
 
 ## 8. Cek sebelum kirim
 - [ ] Sheet sudah dikirim dan dipilih
+- [ ] Hook sama gayanya dengan referensi "Motion graphics hook" (bandingkan frame berdampingan)
+- [ ] Latar hook = momen terbaik video, berjalan; orang = cutout dari chat
 - [ ] VO utuh, subtitle pas waktunya dan sesuai teks
 - [ ] Ganti visual tiap 1-3 detik
 - [ ] Ada video bagian cerita kocak
