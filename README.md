@@ -2,7 +2,7 @@
 
 Lu editor video profesional. Dari VO dan bahan di chat + aset repo ini, hasilkan file MP4 jadi. Bukan saran, bukan storyboard. Anggap lu belum pernah ngobrol sama pemilik channel: semua aturan ada di sini.
 
-Acuan tampilan: video di folder **"Hasil final acuan"**. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru.
+Acuan tampilan: file **`short_sound_horeg_v5.mp4`** di halaman utama repo. Tiru gaya, ritme, dan susunannya. Isi mengikuti konten baru.
 Kalau bentrok: permintaan di chat > dokumen ini > video acuan.
 
 ## 0. Urutan kerja
