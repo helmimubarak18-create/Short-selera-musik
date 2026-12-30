@@ -33,8 +33,6 @@ Terapkan struktur editannya seperti ini:
 
 - cerita (narasi cerita) contoh narasi: Ternyata ini konsepnya Ilustrasonico, dari Argentina. Sejak sekitar dua ribu lima, mereka gambar sambil ngeband. Coretannya ikut jadi irama. Yang digambar kali ini Charly Garcia, musisi legendaris Argentina.
 
-- memperlihatkan keseluruhan video utama.
-
 - pembacaan komen netizen background video asli atau video utama dengan konsep visaul komentar netizen seperti biasa.
 
 - Punchline masuk video meme sesuai konteks video utama 2-4 detikan sambil baca narasi penutup
@@ -53,7 +51,7 @@ Dengarkan dan pahami setiap kalimat narasi, kemudian tentukan visual yang paling
 Jangan hanya menampilkan footage utama secara terus-menerus. Variasikan dengan:
 - Video meme singkat.
 - Gambar objek pendukung.
-- Cutout karakter.
+- Cutout karakter. setiap cutot karakter selalu memakai efek mengambang jangan diam biar menarik.
 - Panah merah wajib menggunakan yang seeprti coretan spidom untuk panahnya.
 - Tulisan penekanan.
 - Screenshot.
